@@ -11,7 +11,7 @@ C# ve **.NET** kullanılarak **Nesne Yönelimli Programlama (OOP)** prensipleriy
 
 ## 🛠️ Kullanılan C# ve OOP Yapıları
 
-Proje, temel C# dil özelliklerini ve nesne yönelimli tasarım desenlerini gerçek bir senaryo üzerinde uygulamak amacıyla iki katmanlı (`Modeller.cs` ve `Program.cs`) olarak yapılandırılmıştır:
+Proje, temel C# dil özelliklerini ve nesne yönelimli tasarım desenlerini gerçek bir senaryo üzerinde uygulamak amacıyla iki katmanlı (`SporSalonuModelleri.cs` ve `Program.cs`) olarak yapılandırılmıştır:
 
 * **Kalıtım (Inheritance):** `Uye` ana sınıfından türetilen `StandartUye` ve `VipUye` alt sınıfları (`: base(...)`).
 * **Çok Biçimlilik (Polymorphism):** `virtual` ve `override` metotlar ile üyelik tipine göre özelleşen `AylikAidatHesapla()` davranışı ve `is` pattern matching ile çalışma zamanı tip kontrolü.
@@ -24,5 +24,6 @@ Proje, temel C# dil özelliklerini ve nesne yönelimli tasarım desenlerini ger�
 
 ```text
 SporSalonuSistemi/
-├── Modeller.cs    # Enum, Struct, Static yardımcı sınıf ve Üye sınıf hiyerarşisi
-└── Program.cs     # İnteraktif konsol menüsü ve uygulama akışı
+├── SporSalonuModelleri.cs  # Enum, Struct, Static yardımcı sınıf ve Üye sınıf hiyerarşisi
+└── Program.cs              # İnteraktif konsol menüsü ve uygulama akışı
+```
